@@ -4,3 +4,4 @@ This repository contains a collection of programs, exercises, activities and imp
 
 # Topics Covered
   • /OpenHashing - Contains my implementation of open hashing for handling collisions in hash tables.
+  • /CloseHashing - My implementation of closed hashing (open addressing) in C. It uses linear probing to resolve collisions and tombstones to preserve lookups after deletion.
