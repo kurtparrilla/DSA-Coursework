@@ -3,6 +3,6 @@
 This repository contains a collection of programs, exercises, activities and implementations completed during my Data Structures and Algorithms Course.
 
 # Topics Covered
-  • /OpenHashing - Contains my implementation of open hashing for handling collisions in hash tables.
-  • /CloseHashing - My implementation of closed hashing (open addressing) in C. It uses linear probing to resolve collisions and tombstones to preserve lookups after deletion.
-  • /Set          - Uses bit manipulation to implement set operations in C, including union, intersection and difference. 
+  - [OpenHashing](./OpenHashing)   - Contains my implementation of open hashing for handling collisions in hash tables.
+  - [CloseHashing](./CloseHashing) - My implementation of closed hashing (open addressing) in C. It uses linear probing to resolve collisions and tombstones to preserve lookups after deletion.
+  - [Set](./Set)                   - Uses bit manipulation to implement set operations in C, including union, intersection and difference. 
