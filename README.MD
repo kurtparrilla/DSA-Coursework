@@ -8,3 +8,4 @@ This repository contains a collection of programs, exercises, activities and imp
   - [Set](./Set)                   - Uses bit manipulation to implement set operations in C, including union, intersection and difference.
   - [Graphs DijkstraAlgo](./Graphs/DijkstraAlgo) - My implementation of Dijkstra's Algorithm in C.
   - [Graphs FloydWarshall](./Graphs/FloydWarshall) - My implementation of Floyd Warshall's Algorithm in C.
+  - [Bst [BST-P1]-HashtagTrends](./Bst/[BST-P1]-HashtagTrends) - My solution to Question 1 of the practice exam.
