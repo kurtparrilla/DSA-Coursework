@@ -10,3 +10,4 @@ This repository contains a collection of programs, exercises, activities and imp
   - [Graphs FloydWarshall](./Graphs/FloydWarshall) - My implementation of Floyd Warshall's Algorithm in C.
   - [Bst [BST-P1]-HashtagTrends](./Bst/[BST-P1]-HashtagTrends) - My solution to Question 1 of the practice exam.
   - [Bst [BST-P2]-CanteenQueue](./Bst/[BST-P2]-CanteenQueue) - My solution to Question 2 of the practice exam.
+  - [Cursor](./Cursor) - My implementation of front insertion in a cursor-based linked list.
