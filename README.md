@@ -11,3 +11,4 @@ This repository contains a collection of programs, exercises, activities and imp
   - [Bst [BST-P1]-HashtagTrends](./Bst/[BST-P1]-HashtagTrends) - My solution to Question 1 of the practice exam.
   - [Bst [BST-P2]-CanteenQueue](./Bst/[BST-P2]-CanteenQueue) - My solution to Question 2 of the practice exam.
   - [Cursor](./Cursor) - My implementation of front insertion in a cursor-based linked list.
+  - [Heap MaxHeap](./Heap/MaxHeap) - My implementation of an array based max heap in C, with insertion and removal of the largest element.
